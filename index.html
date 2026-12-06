@@ -10,12 +10,16 @@
     <h3>Periodic Table Information Finder/h3>
     <p>Instructions: Enter the symbol of a non-metal element (Example: H, O, Cl, Ne, Xe)</p>
 
-<form>
-    <p>Element Symbol</p>
-    <input type="text" placeholder="Search your element" name="nonmetal">
-    <input type="button" py-click="search_elem" value="Check details">
-    <div id="result"></div>
-    <py-script src="main.py"></py-script>
-</form>
-</body>
-</html>
+<!-- DIV -->
+        <div class="card">
+            <h1>Non Elements</h1>
+            <form>
+                <input type="text" id="non_elements" placeholder="Enter an element symbol">
+                <input type="button" py-click="element_checker" value="Search">
+            </form>
+            <div id="element"></div>
+        </div>
+
+    <script type="py" src="main2.py"></script>
+    </body>
+    </html>
